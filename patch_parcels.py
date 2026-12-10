@@ -725,6 +725,11 @@ EDITS = {
         Rowayton Union Cemetery was established in 1849.
         """,
     },
+    "5-80-23-0": {
+        "Notes": f"""
+        This house has a historical plaque that reads "Harold and May Wilson House, c. 1925".
+        """
+    },
 }
 
 def main():
