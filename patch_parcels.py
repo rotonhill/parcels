@@ -121,6 +121,7 @@ ADDED_FEATURES = [{
         The Connecticut Potato Chip factory was located here from 1927 until 1960.
         In addition to making and distributing bags of potato chips, the company also
         sold fruit and vegetables and, starting in 1937, beer, cider and liquor.
+        <p><img src="images/chips.png" alt="Connecticut Potato Chips Ad" width="280"></p>
         <p>
         From about 1960 to 1985 the building was a Handyman Lumber store. The CVS
         that's currently on this lot was built in 2013.
@@ -492,6 +493,12 @@ EDITS = {
         This house has a historical plaque that reads "The Thomas Farmhouse c. 1880".
         """
     },
+    # 239 Highland Ave, approximately.
+    # Rowayton Woods. This is the survivor of de-duplication, so we want it to represent
+    # the whole development.
+    "5-80-200-1/01": {
+        "Location": "Rowayton Woods Dr",
+    },
     # 284 Highland Ave
     "5-81-157-0": {
         "Notes": f"""
@@ -531,6 +538,25 @@ EDITS = {
         Norwalk</a>, plus many other theaters. Mortimer's son Clegg Hoyt was an actor who
         among many other roles had a small part in the Star Trek pilot
         (<a href="https://www.imdb.com/name/nm0398455/?ref_=ext_shr_lnk">IMDb</a>).
+        """
+    },
+    # 300 Highland Ave
+    "5-81-100-0": {
+        "Notes": f"""
+        Brien McMahon High School was built on Ira Ford Hoyt's former property (among others),
+        which by that point was occupied by his granddaughter, architect Margaret Hoyt Smith.
+        They moved the Hoyt home across the street to its present location at 297 Highland.
+        Margaret ensured that the construction spared a set of large juniper trees that had
+        been planted by her grandfather.
+        <p>
+        The school was named for <a href="https://en.wikipedia.org/wiki/Brien_McMahon">Brien
+        McMahon (1903-1952)</a>, a United States senator and an enthusiastic advocate for
+        Nuclear weaponry.
+        <p>
+        The high school was also the original location of Norwalk Community College, which
+        held classes in the afternoon when High School classes were not in session. The
+        college moved to the former Remington Rand factory at 333 Wilson Ave. in about 1971,
+        before finally moving to its present location in 1991.
         """
     },
     # 318 Highland Ave
@@ -647,6 +673,29 @@ EDITS = {
         This house has a historical plaque that reads "The Julius and Bessie L. West House c. 1924".
         """
     },
+    # 381 Rowayton Ave.
+    "5-79-1-0": {
+        "Location": "Union Cemetery",
+        "StreetName": "ROWAYTON AVE",
+        "StreetNum": 381,
+        "valid_from": 1849,
+        "YearBuilt": 1849,
+        "Notes": f"""
+        Rowayton Union Cemetery was established in 1849.
+        """,
+    },
+    # 409 Rowayton Ave.
+    "5-79-3-0": {
+        "Location": "Brookside Cemetery",
+        "StreetName": "ROWAYTON AVE",
+        "StreetNum": 409,
+        "Notes": f"""
+        This cemetery operated between approximatey 1724 and 1867, when it was replaced
+        by the Rowayton Union Cemetery down the road.
+        """,
+        "valid_from": 1724,
+        "YearBuilt": 1724,
+    },
     # 11 Sheffield Ave
     "6-28C-6-0": {
         "Notes": f"""
@@ -660,8 +709,8 @@ EDITS = {
     # 6 Charcoal Rd
     "5-81-253-0": {
         "Notes": f"""
-        There's a chance that this was the home of George Hoyt in the 1860s, and therefore
-        the house that Johan Heinrich Schulte purchased shortly before he was
+        There's a chance that this was the home of Major George Hoyt in the 1860s, and if
+        so then it's the house that Johan Heinrich Schulte purchased shortly before he was
         <a href="https://www.rotonhill.com/the-case-of-the-miserly-millionaire">murdered
         in the nearby woods in 1878.</a>
         """
@@ -699,32 +748,7 @@ EDITS = {
         <a href="index.html?parcel=HadikField&year=1922">Hadik Field</a>.
         """
     },
-    # Rowayton Woods. This is the survivor of de-duplication, so we want it to represent
-    # the whole development.
-    "5-80-200-1/01": {
-        "Location": "Rowayton Woods Dr",
-    },
-    "5-79-3-0": {
-        "Location": "Brookside Cemetery",
-        "StreetName": "ROWAYTON AVE",
-        "StreetNum": 409,
-        "Notes": f"""
-        This cemetery operated between approximatey 1724 and 1867, when it was replaced
-        by the Rowayton Union Cemetery down the road.
-        """,
-        "valid_from": 1724,
-        "YearBuilt": 1724,
-    },
-    "5-79-1-0": {
-        "Location": "Union Cemetery",
-        "StreetName": "ROWAYTON AVE",
-        "StreetNum": 381,
-        "valid_from": 1849,
-        "YearBuilt": 1849,
-        "Notes": f"""
-        Rowayton Union Cemetery was established in 1849.
-        """,
-    },
+    # 23 Vanderbilt Ave.
     "5-80-23-0": {
         "Notes": f"""
         This house has a historical plaque that reads "Harold and May Wilson House, c. 1925".
