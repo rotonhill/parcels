@@ -106,6 +106,35 @@ ADDED_FEATURES = [{
             [-73.4334204, 41.0921791],
             [-73.4341777, 41.0918379]]]
     }
+},
+{
+    "type": "Feature",
+    "properties": {
+        "ParcelID": "ConnecticutPotatoChips",
+        "YearBuilt": 1927,
+        "valid_from": 1927,
+        "valid_to": 1986,
+        "Location": "Post Road",
+        "StreetName": "POST ROAD",
+        "StreetNum": 255,
+        "Notes": f"""
+        The Connecticut Potato Chip factory was located here from 1927 until 1960.
+        In addition to making and distributing bags of potato chips, the company also
+        sold fruit and vegetables and, starting in 1937, beer, cider and liquor.
+        <p>
+        From about 1960 to 1985 the building was a Handyman Lumber store. The CVS
+        that's currently on this lot was built in 2013.
+        """
+    },
+    "geometry":{
+        "type":"Polygon",
+        "coordinates":[[
+            [-73.4358494, 41.1023716],
+            [-73.4358816, 41.102121],
+            [-73.4349303, 41.1021547],
+            [-73.4348498, 41.1028035],
+            [-73.4358494, 41.1023716]]]
+    }
 }]
 
 # Property key used to identify each feature
